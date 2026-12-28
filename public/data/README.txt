@@ -1,0 +1,1 @@
+يُنشأ ملف ayah-boxes.json تلقائياً بواسطة scripts/fetch-mushaf-images.mjs من ملف versePolygons.min.json التابع لنفس إصدار صور MoKhawatmi. لا تضع إحداثيات من طبعات أخرى هنا. الإصدار: mokhawatmi-tajweed-740x1150-v1، والأبعاد المرجعية 740×1150.

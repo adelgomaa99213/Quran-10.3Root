@@ -1,0 +1,84 @@
+{
+  "_note": "تحقق من كل رابط قبل الاعتماد عليه. نزّل البيانات وقت البناء وخزّنها داخل المستودع قدر الإمكان.",
+  "mushaf": {
+    "docs": "https://qul.tarteel.ai/docs/mushaf-layout",
+    "official_publisher": "https://qurancomplex.gov.sa",
+    "image_edition": {
+      "name": "MoKhawatmi Tajweed Mushaf with verse polygons",
+      "repository": "https://github.com/MoKhawatmi/tajweed-mushaf-verse-maps",
+      "branch": "master",
+      "images": "Quran Pages Images/p_1.webp ... p_604.webp",
+      "coordinates": "versePolygons.min.json",
+      "dimensions": "740x1150",
+      "license_status": "No explicit LICENSE file was visible in repository root at review time; obtain written redistribution permission before public/commercial redistribution."
+    }
+  },
+  "text_and_metadata_api": {
+    "quran_foundation_docs": "https://api-docs.quran.com/docs/tutorials/fonts/page-layout",
+    "base": "https://apis.quran.foundation/content/api/v4",
+    "auth": "يتطلب مفتاح عميل (Client ID/Secret) من Quran Foundation. لا تضعه في كود الواجهة."
+  },
+  "tafsir": {
+    "api_base": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@v1/tafsir",
+    "editions_index": "https://cdn.jsdelivr.net/gh/spa5k/tafsir_api@v1/tafsir/editions.json",
+    "ayah_url_pattern": "{api_base}/{edition_slug}/{surah}/{ayah}.json",
+    "surah_url_pattern": "{api_base}/{edition_slug}/{surah}.json",
+    "repo": "https://github.com/spa5k/tafsir_api",
+    "arabic_slugs_confirmed": [
+      "ar-tafseer-al-saddi",
+      "ar-tafsir-ibn-kathir",
+      "ar-tafsir-muyassar",
+      "ar-tafsir-al-tabari",
+      "ar-tafsir-al-wasit",
+      "ar-tafsir-al-jami-al-wajiz"
+    ],
+    "slugs_to_find_in_editions_json": [
+      "الجلالين",
+      "القرطبي",
+      "البغوي",
+      "المختصر في التفسير",
+      "أسباب النزول للواحدي (Wahidi)"
+    ],
+    "other_sources": {
+      "qul_tafsir": "https://qul.tarteel.ai/resources/tafsir",
+      "altafsir": "https://www.altafsir.com/",
+      "tanzil": "https://tanzil.net/"
+    }
+  },
+  "asbab_alnuzul": {
+    "note": "الواحدي مضمّن في مستودع tafsir_api لبعض الآيات فقط (الآيات التي لا سبب لها ترجع 404 أو فارغة: تعامل معها كحالة طبيعية).",
+    "check": "ابحث في editions.json عن Wahidi"
+  },
+  "audio": {
+    "everyayah": {
+      "pattern": "https://everyayah.com/data/{folder}/{SSS}{AAA}.mp3",
+      "full_zip_example": "https://everyayah.com/data/Alafasy_128kbps/000_versebyverse.zip",
+      "folders_confirmed": {
+        "العفاسي": "Alafasy_128kbps",
+        "الحصري": "Husary_128kbps",
+        "الحصري مجوّد": "Husary_128kbps_Mujawwad",
+        "عبد الباسط مرتل": "Abdul_Basit_Murattal_192kbps",
+        "المنشاوي مرتل": "Minshawy_Murattal_128kbps",
+        "السديس": "Abdurrahmaan_As-Sudais_192kbps",
+        "الشريم": "Saood_ash-Shuraym_128kbps",
+        "المعيقلي": "Maher_AlMuaiqly_128kbps",
+        "الحذيفي": "Hudhaify_128kbps",
+        "أيمن سويد": "Ayman_Sowaid_64kbps",
+        "الغامدي": "Ghamadi_40kbps",
+        "هاني الرفاعي": "Hani_Rifai_192kbps",
+        "أبو بكر الشاطري": "Abu_Bakr_Ash-Shaatree_128kbps"
+      },
+      "note_verify": "تحقق من وجود كل مجلد بطلب 001001.mp3 قبل اعتماده."
+    },
+    "mp3quran": {
+      "reciters_api": "https://mp3quran.net/api/v3/reciters?language=ar",
+      "site": "https://mp3quran.net",
+      "use": "ملفات سور كاملة لمئات القراء (للتحميل أوفلاين لكل سورة)"
+    },
+    "word_timing_sources": [
+      "https://huggingface.co/datasets/quranlab/quran-audio",
+      "https://gitea.com/Abdullatif-Eida/quran_timing_data"
+    ],
+    "word_timing_note": "لتظليل الآية مع التلاوة: لملفات everyayah كل ملف = آية، فالتزامن تلقائي. لملفات السورة الكاملة تحتاج بيانات توقيت (segments)."
+  }
+}

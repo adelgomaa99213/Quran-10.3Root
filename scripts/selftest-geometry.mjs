@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {clientToImagePoint,findAyahAt,pointInPolygon} from '../src/ayah-geometry.js';
+const point=clientToImagePoint(150,250,{left:100,top:200,width:100,height:200,right:200,bottom:400},740,1150);
+assert.deepEqual(point,{x:370,y:287.5});
+assert.equal(clientToImagePoint(99,250,{left:100,top:200,width:100,height:200,right:200,bottom:400},740,1150),null);
+const page={ayahs:[{key:'1:1',bbox:{width:300,height:300},segments:[{points:[{x:0,y:0},{x:300,y:0},{x:300,y:300},{x:0,y:300}]}]},{key:'1:2',bbox:{width:100,height:100},segments:[{points:[{x:200,y:200},{x:300,y:200},{x:300,y:300},{x:200,y:300}]}]}]};
+assert.equal(findAyahAt(page,250,250).key,'1:2');
+assert.equal(findAyahAt(page,500,500),null);
+assert.equal(pointInPolygon(100,100,page.ayahs[0].segments[0].points),true);
+console.log('geometry selftest OK');

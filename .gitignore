@@ -1,0 +1,16 @@
+node_modules/
+dist/
+android/
+public/data/pages/
+public/data/index.json
+public/data/ayah-boxes.json
+public/mushaf/
+
+public/fonts/UthmanicHafs_V22.ttf
+# أسرار التوقيع — لا تُرفع أبداً
+*.jks
+*.keystore
+keystore.properties
+github-secrets.txt
+KEYSTORE_BASE64.txt
+.env

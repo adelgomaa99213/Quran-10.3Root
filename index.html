@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#14532D">
+  <meta name="description" content="مصحف التجويد المحفظ — مصحف المدينة ملوّن بأحكام التجويد، مع التفسير وأسباب النزول وتكرار التلاوة.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <title>مصحف التجويد المحفظ</title>
+</head>
+<body>
+  <div id="app">
+    <header id="top" class="chrome">
+      <button id="menuBtn" data-icon="menu" aria-label="الفهرس"></button>
+      <h1 id="title">مصحف التجويد المحفظ</h1>
+      <button id="searchBtn" data-icon="search" aria-label="بحث"></button>
+      <button id="bmBtn" data-icon="bookmark" aria-label="الإشارات المرجعية"></button>
+      <button id="fullBtn" data-icon="fullscreen" aria-label="ملء الشاشة" aria-pressed="false"></button>
+      <button id="settingsBtn" data-icon="settings" aria-label="الإعدادات"></button>
+    </header>
+    <main id="scroller"><div id="page" class="loading"></div></main>
+
+    <div id="scrollctl" class="chrome">
+      <div id="scrollPanel">
+        <button id="scrollPlay" data-icon="play" aria-label="تشغيل/إيقاف التمرير"></button>
+        <button id="speedMinus" data-icon="minus" aria-label="أبطأ"></button>
+        <input id="speedRange" type="range" min="1" max="20" step="1" aria-label="سرعة التمرير">
+        <button id="speedPlus" data-icon="plus" aria-label="أسرع"></button>
+        <b id="speedVal">٤</b>
+      </div>
+      <button id="scrollBtn" data-icon="scroll" aria-label="التمرير التلقائي"></button>
+    </div>
+
+    <div id="status" class="chrome" hidden></div>
+    <div id="legend"></div>
+    <nav id="bar" class="chrome">
+      <button id="next" data-icon="right" aria-label="الصفحة التالية"></button>
+      <button id="repeatBtn" data-icon="repeat" aria-label="تكرار التلاوة"></button>
+      <button id="playBtn" class="play" data-icon="play" aria-label="تشغيل/إيقاف التلاوة"></button>
+      <button id="prev" data-icon="left" aria-label="الصفحة السابقة"></button>
+    </nav>
+    <div id="toast" role="status"></div>
+    <div id="sheetRoot"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

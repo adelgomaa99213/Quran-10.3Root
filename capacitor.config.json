@@ -1,0 +1,6 @@
+{
+  "appId": "com.adelgomaasaad.tajweedmushaf",
+  "appName": "مصحف التجويد المحفظ",
+  "webDir": "dist",
+  "android": { "allowMixedContent": false }
+}
